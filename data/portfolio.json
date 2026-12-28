@@ -37,7 +37,7 @@
       "faculty": "Fakultas Teknik",
       "major": "S1 Pendidikan Teknologi Informasi",
       "description": "Saat ini, saya sedang menempuh pendidikan di Universitas Negeri Surabaya, berada di Fakultas Teknik, Program Studi S1 Pendidikan Teknologi Informasi",
-      "image": "/assets/edu-unesa.png"
+      "image": "/assets/unesa.png"
     },
     {
       "institution": "SMA Negeri 1 Pamekasan",
@@ -45,7 +45,7 @@
       "faculty": null,
       "major": "MIPA",
       "description": "Saya adalah lulusan SMA Negeri 1 Pamekasan, lulus pada tahun 2021 di jurusan MIPA.",
-      "image": "/assets/edu-smansa.png"
+      "image": "/assets/smansa.png"
     }
   ],
   "skills": [
