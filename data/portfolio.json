@@ -1,0 +1,561 @@
+{
+  "meta": {
+    "source_pdf": "portfolio.pdf",
+    "total_pages": 19,
+    "language": "id",
+    "portfolio_year": 2026,
+    "extracted_at": "2026-12-27"
+  },
+  "profile": {
+    "brand": "PORTFOLIO.",
+    "greeting": "Hello Everyone.",
+    "full_name": "Aryawangi Rahmawanto",
+    "display_name": "ARYAWANGI RAHMAWANTO",
+    "role_tagline": "Mahasiswa S1 Pendidikan Teknologi Informasi | UI/UX Designer & Tech Enthusiast",
+    "education_current": {
+      "institution": "Universitas Negeri Surabaya",
+      "faculty": "Fakultas Teknik",
+      "program": "S1 Pendidikan Teknologi Informasi",
+      "semester": 8
+    },
+    "avatar": "/assets/profile-hero.png",
+    "about_photo": "/assets/about-photo.png",
+    "skills_photo": "/assets/skills-photo.png",
+    "closing_illustration": "/assets/closing-illustration.png"
+  },
+  "summary": {
+    "about": "Saya adalah seorang mahasiswa semester 8 Program Studi S1 Pendidikan Teknologi Informasi di Universitas Negeri Surabaya yang memiliki rasa ingin tahu yang tinggi dan semangat untuk mempelajari hal-hal baru. Saya mampu bekerja baik secara tim maupun mandiri, serta memiliki kemampuan berbicara yang baik, membaca, memahami, dan menjalankan instruksi kerja dengan baik. Selain itu, saya memiliki jiwa kepemimpinan yang kuat dan selalu mengutamakan kejujuran serta pengambilan keputusan secara kolektif.",
+    "skills_overview": "Dengan keahlian yang luas dalam bidang teknologi informasi, saya seorang profesional yang berpengalaman dalam desain antarmuka pengguna (UI/UX), bahasa pemrograman, jaringan komputer, penyuntingan video, pengembangan web, dan kreasi konten. Dengan tingkat keahlian yang tinggi dalam setiap bidang tersebut, saya berkomitmen untuk memberikan kontribusi yang signifikan dalam proyek-proyek yang saya tangani, dengan terus mengembangkan keterampilan dan pengetahuan saya secara berkelanjutan.",
+    "closing_title": "TERIMA KASIH",
+    "closing_message": "Dengan keahlian yang telah saya kembangkan dan komitmen untuk terus belajar dan berkembang, saya siap untuk menghadapi setiap tantangan baru dan memberikan kontribusi yang berharga dalam proyek-proyek mendatang. Terima kasih atas kesempatan yang diberikan dan saya berharap dapat berkolaborasi dengan Anda di masa depan.",
+    "cv_url": null
+  },
+  "education": [
+    {
+      "institution": "Universitas Negeri Surabaya",
+      "period": "2022 - Sekarang",
+      "faculty": "Fakultas Teknik",
+      "major": "S1 Pendidikan Teknologi Informasi",
+      "description": "Saat ini, saya sedang menempuh pendidikan di Universitas Negeri Surabaya, berada di Fakultas Teknik, Program Studi S1 Pendidikan Teknologi Informasi",
+      "image": "/assets/edu-unesa.png"
+    },
+    {
+      "institution": "SMA Negeri 1 Pamekasan",
+      "period": "2019 - 2021",
+      "faculty": null,
+      "major": "MIPA",
+      "description": "Saya adalah lulusan SMA Negeri 1 Pamekasan, lulus pada tahun 2021 di jurusan MIPA.",
+      "image": "/assets/edu-smansa.png"
+    }
+  ],
+  "skills": [
+    { "name": "UI/UX Designer", "level": 93, "category": "Design" },
+    { "name": "Networking", "level": 90, "category": "IT" },
+    { "name": "Video Editor", "level": 90, "category": "Creative" },
+    { "name": "F&B", "level": 85, "category": "Operations" },
+    { "name": "Content Creator", "level": 85, "category": "Creative" },
+    { "name": "Web Development", "level": 80, "category": "Development" }
+  ],
+  "experience": [
+    {
+      "company": "JNE",
+      "role": "Admin Staff",
+      "period": null,
+      "duration": null,
+      "description": "Saya memiliki pengalaman bekerja sebagai staff admin di JNE dengan pengalaman dalam manajemen logistik dan pelayanan pelanggan. Saya bertanggung jawab memastikan kelancaran pengiriman barang dan menangani dokumen penting, serta memberikan solusi cepat untuk meningkatkan kepuasan pelanggan.",
+      "image": "/assets/exp-jne.png",
+      "page": 5,
+      "needs_review": false
+    },
+    {
+      "company": "TelkomAkses",
+      "role": "Dismantling",
+      "period": null,
+      "duration": null,
+      "description": "Saya memiliki pengalaman dalam bidang Dismantling di Telkomakses, dengan keahlian dalam membongkar dan menangani peralatan telekomunikasi, memberikan pelayanan terbaik kepada pelanggan, serta menyusun laporan dengan tepat waktu.",
+      "image": "/assets/exp-telkomakses.png",
+      "page": 6,
+      "needs_review": false
+    },
+    {
+      "company": "NesaRide",
+      "role": "Presedir Utama, Leader, Admin Driver",
+      "period": null,
+      "duration": null,
+      "description": "Saya adalah Presedir Utama driver ojek online NesaRide, berkomitmen memberikan layanan terbaik dan memastikan setiap pengemudi bekerja profesional. Dengan pengalaman luas, saya menjamin keamanan, kenyamanan, dan kepuasan pelanggan, menjadikan NesaRide pilihan utama untuk transportasi cepat dan handal.",
+      "image": "/assets/exp-nesaride.png",
+      "page": 7,
+      "needs_review": false
+    },
+    {
+      "company": "Es Teh S.O.L.O",
+      "role": "Crew Outlet",
+      "period": null,
+      "duration": "6 bulan",
+      "description": "Bekerja selama 6 bulan sebagai Crew Outlet, saya bertanggung jawab penuh dalam meracik pesanan minuman sesuai SOP untuk menjaga konsistensi rasa, menjaga kebersihan area kerja, dan memberikan pelayanan pelanggan yang prima di lingkungan yang dinamis dan bertempo cepat.",
+      "image": "/assets/exp-esteh-solo.png",
+      "page": 8,
+      "needs_review": false
+    },
+    {
+      "company": "Cheezy Coin",
+      "role": "Crew Outlet (Part Time)",
+      "period": null,
+      "duration": "6 bulan (bersamaan dengan Es Teh S.O.L.O)",
+      "description": "Bekerja selama 6 bulan secara paruh waktu (part time) sembari bekerja di Es Teh S.O.L.O, bertugas menangani operasional harian stan Cheezy Coin. Fokus utama meliputi penyiapan produk makanan yang higienis, manajemen stok bahan baku, serta melayani transaksi pelanggan secara cepat, tepat, dan ramah.",
+      "image": "/assets/exp-cheesy-coin.png",
+      "page": 9,
+      "needs_review": false
+    }
+  ],
+  "organizations": [
+    {
+      "name": "Biro ArTi Musik",
+      "role": "Ketua Biro ArTi Musik",
+      "period": "September 2023 - Sekarang",
+      "description": "Sebagai Ketua Biro ArTi Musik di Jurusan Teknik Informatika UNESA, saya bertanggung jawab memimpin tim untuk menggabungkan seni musik dan teknologi informasi. Kami tidak hanya mengadakan konser dan pertunjukan musik, tetapi juga mengembangkan proyek-proyek inovatif yang memanfaatkan teknologi untuk meningkatkan pengalaman musik kami. Saya percaya bahwa dengan memadukan kreativitas musikal dengan keahlian teknis, kami dapat menciptakan sesuatu yang istimewa dan bermanfaat bagi seluruh komunitas kami.",
+      "image": "/assets/org-arti-musik.png",
+      "page": 10
+    },
+    {
+      "name": "Sinergi Unesa",
+      "role": "Anggota Departemen Sosial dan Masyarakat",
+      "period": "April 2024 - Sekarang",
+      "description": "Sebagai anggota Organisasi Sinergi UNESA di departemen Sosial dan Masyarakat, saya aktif terlibat dalam kegiatan yang bertujuan meningkatkan kesejahteraan masyarakat. Saya percaya kolaborasi dan aksi nyata dapat membawa perubahan positif yang signifikan bagi komunitas kita.",
+      "image": "/assets/org-sinergi-unesa.png",
+      "page": 10
+    }
+  ],
+  "committees": [
+    {
+      "name": "Ameliorer",
+      "role": "Anggota Sie Pubdekdok & Penanggung Jawab Kelompok Mahasiswa Baru",
+      "period": "Juli 2023 - Nov 2023",
+      "description": "Sebagai anggota Sie Pubdekdok dalam Kepanitiaan Ospek Jurusan Teknik Informatika (AMELIORER) sekaligus Penanggung Jawab Kelompok Mahasiswa Baru, saya bertugas memastikan terselenggaranya dokumentasi acara dengan baik serta menyediakan informasi yang diperlukan bagi mahasiswa baru. Selain itu, tanggung jawab saya juga mencakup memastikan bahwa mahasiswa baru merasa diterima dan mendapat bantuan yang memadai dalam proses adaptasi mereka di lingkungan kampus.",
+      "image": "/assets/committee-ameliorer.png",
+      "page": 11
+    },
+    {
+      "name": "KPU Informatika",
+      "role": "Ketua Sie Pubdekdok",
+      "period": "Januari 2024",
+      "description": "Sebagai Ketua Sie Pubdekdok dalam Kepanitiaan Komisi Pemilihan Umum Raya Rumpun Teknik Informatika, tugas saya adalah mengelola dan memastikan dokumentasi acara berjalan lancar dan terdokumentasi dengan baik. Saya bertekad untuk menyediakan informasi yang akurat serta memastikan kepatuhan terhadap prosedur yang berlaku, dengan tujuan menjaga transparansi dan kesuksesan pelaksanaan pemilihan umum.",
+      "image": "/assets/committee-kpu.png",
+      "page": 11
+    },
+    {
+      "name": "MM Informatika",
+      "role": "Anggota Sie Pubdekdok",
+      "period": "Maret 2024",
+      "description": "Sebagai anggota Sie Pubdekdok dalam Kepanitiaan Musyawarah Mahasiswa Rumpun Teknik Informatika, saya bertanggung jawab untuk mengelola dokumentasi acara dengan cermat dan terstruktur, memastikan integritas dan transparansi dalam seluruh proses musyawarah.",
+      "image": "/assets/committee-mm.png",
+      "page": 11
+    }
+  ],
+  "projects": [
+    {
+      "slug": "ardulabs",
+      "title": "ArduLabs",
+      "year": null,
+      "category": "Web Pembelajaran",
+      "featured": true,
+      "short_description": "Media pembelajaran berbasis web untuk mengatasi kurangnya pemahaman konseptual logika pemrograman dasar bagi siswa.",
+      "description": "Media pembelajaran berbasis web untuk mengatasi kurangnya pemahaman konseptual logika pemrograman dasar bagi siswa.",
+      "tags": ["Web App", "EdTech", "Pemrograman Dasar"],
+      "repo_url": null,
+      "demo_url": null,
+      "image": "/assets/project-ardulabs.png",
+      "page": null
+    },
+    {
+      "slug": "web-moro-seneng",
+      "title": "Web Moro Seneng",
+      "year": 2024,
+      "category": "UI/UX & Web",
+      "featured": true,
+      "short_description": "Web untuk menampilkan profil dan transaksi pemesanan secara online.",
+      "description": "Web untuk menampilkan profil dan transaksi pemesanan secara online.",
+      "tags": ["UI/UX", "Web Development", "F&B Website"],
+      "repo_url": "https://github.com/ZxuZen/Warung-Kopi.git",
+      "demo_url": null,
+      "image": "/assets/project-moro-seneng.png",
+      "page": 12
+    },
+    {
+      "slug": "e-kinerja",
+      "title": "E-Kinerja",
+      "year": null,
+      "category": "Mobile App",
+      "featured": true,
+      "short_description": "Sistem informasi digital berbasis aplikasi mobile untuk mengelola, memantau, dan menilai kinerja Aparatur Sipil Negara (ASN).",
+      "description": "Sistem informasi digital berbasis aplikasi mobile untuk mengelola, memantau, dan menilai kinerja Aparatur Sipil Negara (ASN).",
+      "tags": ["Mobile App", "Sistem Informasi", "ASN"],
+      "repo_url": null,
+      "demo_url": null,
+      "image": "/assets/project-e-kinerja.png",
+      "page": null
+    },
+    {
+      "slug": "e-detik",
+      "title": "E-Detik",
+      "year": null,
+      "category": "Web App",
+      "featured": true,
+      "short_description": "Aplikasi berbasis web inovatif untuk mendeteksi secara dini risiko pada ibu hamil.",
+      "description": "Aplikasi berbasis web inovatif untuk mendeteksi secara dini risiko pada ibu hamil.",
+      "tags": ["Web App", "Kesehatan", "Deteksi Dini"],
+      "repo_url": null,
+      "demo_url": null,
+      "image": "/assets/project-e-detik.png",
+      "page": null
+    },
+    {
+      "slug": "sipeka",
+      "title": "SiPeKa",
+      "year": null,
+      "category": "Mobile App",
+      "featured": true,
+      "short_description": "Sistem Presensi Kehadiran Sekolah untuk mempermudah absensi kehadiran siswa dengan menggunakan aplikasi mobile.",
+      "description": "Sistem Presensi Kehadiran Sekolah untuk mempermudah absensi kehadiran siswa dengan menggunakan aplikasi mobile.",
+      "tags": ["Mobile App", "Presensi", "Sekolah"],
+      "repo_url": null,
+      "demo_url": null,
+      "image": "/assets/project-sipeka.png",
+      "page": null
+    },
+    {
+      "slug": "loundry-cmm",
+      "title": "Loundry CMM",
+      "year": null,
+      "category": "Software Operasional",
+      "featured": true,
+      "short_description": "Perangkat lunak komputer yang dirancang khusus untuk membantu mengelola operasional bisnis Loundry.",
+      "description": "Perangkat lunak komputer yang dirancang khusus untuk membantu mengelola operasional bisnis Loundry.",
+      "tags": ["Software", "Operasional", "UMKM"],
+      "repo_url": null,
+      "demo_url": null,
+      "image": "/assets/project-loundry-cmm.png",
+      "page": null
+    },
+    {
+      "slug": "perpus-ti",
+      "title": "Perpus TI",
+      "year": null,
+      "category": "Perpustakaan Digital",
+      "featured": true,
+      "short_description": "Perangkat lunak dan layanan perpustakaan digital untuk mengelola, mencari, dan mengakses buku koleksi serta bahan bacaan secara elektronik.",
+      "description": "Perangkat lunak dan layanan perpustakaan digital yang memungkinkan penggunanya untuk mengelola, mencari, dan mengakses berbagai buku koleksi dan bahan bacaan secara elektronik.",
+      "tags": ["Digital Library", "Sistem Informasi", "Web App"],
+      "repo_url": null,
+      "demo_url": null,
+      "image": "/assets/project-perpus-ti.png",
+      "page": null
+    },
+    {
+      "slug": "inflix-mobile",
+      "title": "InFlix Mobile",
+      "year": 2023,
+      "category": "UI/UX Mobile",
+      "featured": true,
+      "short_description": "UI/UX InFlix Mobile. Merupakan Design Aplikasi streaming video dan film gratis dengan redesign Netflix.",
+      "description": "Desain aplikasi mobile streaming video dan film gratis dengan konsep redesign Netflix (pada teks asli PDF tertulis \"INLFIX\").",
+      "tags": ["UI/UX", "Mobile Design", "Redesign"],
+      "repo_url": null,
+      "demo_url": null,
+      "image": "/assets/project-inflix.png",
+      "page": 12
+    },
+    {
+      "slug": "smartfan-iot",
+      "title": "SmartFan",
+      "year": 2026,
+      "category": "App IoT",
+      "featured": true,
+      "short_description": "Aplikasi mobile berbasis IoT untuk mengontrol dan memonitor perangkat kipas angin cerdas dari jarak jauh secara real-time.",
+      "description": "SmartFan merupakan aplikasi mobile berbasis Internet of Things (IoT) yang dirancang secara khusus untuk mengontrol dan memonitor perangkat kipas angin cerdas dari jarak jauh. Aplikasi ini memiliki antarmuka yang bersih dengan fitur unggulan berupa pengaturan kecepatan kipas secara real-time dan indikator status konektivitas.",
+      "tags": ["IoT", "Mobile App", "Smart Home"],
+      "repo_url": null,
+      "demo_url": null,
+      "image": "/assets/project-smartfan.png",
+      "page": 13
+    },
+    {
+      "slug": "hydroplant-iot",
+      "title": "HydroPlant",
+      "year": 2026,
+      "category": "App IoT",
+      "featured": true,
+      "short_description": "Aplikasi dashboard IoT terintegrasi sistem pertanian hidroponik pintar dengan monitoring kelembapan tanah dan kontrol pompa air otomatis.",
+      "description": "HydroPlant System adalah aplikasi dashboard IoT yang terintegrasi dengan sistem pertanian hidroponik pintar. Antarmuka aplikasi ini memfasilitasi monitoring persentase kelembapan tanah (Soil Moisture) dan kontrol aktivasi pompa air (Water Pump) otomatis, memaksimalkan efisiensi perawatan dalam agrikultur modern.",
+      "tags": ["IoT", "MQTT", "Smart Agriculture", "Dashboard"],
+      "repo_url": null,
+      "demo_url": null,
+      "image": "/assets/project-hydroplant.png",
+      "page": 13
+    },
+    {
+      "slug": "pamflet-pemira-informatika-2024",
+      "title": "Pamflet Pemilihan Umum Raya Jurusan Informatika 2024",
+      "year": 2024,
+      "category": "Graphic Design",
+      "featured": false,
+      "short_description": "Desain pamflet Debat Pemira Kahima dan Wakahima Jurusan Informatika.",
+      "description": "Pamflet promosi acara Debat Pemira Kahima dan Wakahima Jurusan Informatika (tertera di desain: Senin 25 Desember 2023, 15.00 WIB via Zoom).",
+      "tags": ["Graphic Design", "Pamflet", "KPU Pemira"],
+      "repo_url": null,
+      "demo_url": null,
+      "image": "/assets/design-pamflet-pemira.png",
+      "page": 14
+    },
+    {
+      "slug": "pamflet-musmalub-ti-2024",
+      "title": "Pamflet Musyawarah Mahasiswa Luar Biasa Teknik Informatika 2024",
+      "year": 2024,
+      "category": "Graphic Design",
+      "featured": false,
+      "short_description": "Desain pamflet Musyawarah Mahasiswa Luar Biasa Teknik Informatika 2024 (11-12 Mei 2024, Gedung DPRD Surabaya).",
+      "description": "Pamflet acara Musyawarah Mahasiswa Luar Biasa Teknik Informatika 2024 bertema \"Adaptasi Demi Kompetensi Organisasi\", diselenggarakan 11-12 Mei 2024 di Gedung DPRD Surabaya.",
+      "tags": ["Graphic Design", "Pamflet", "Musma"],
+      "repo_url": null,
+      "demo_url": null,
+      "image": "/assets/design-pamflet-musmalub.png",
+      "page": 14
+    },
+    {
+      "slug": "id-card-musma-informatika-2024",
+      "title": "ID CARD Musyawarah Mahasiswa Informatika 2024",
+      "year": 2024,
+      "category": "Graphic Design",
+      "featured": false,
+      "short_description": "Desain ID Card Musyawarah Mahasiswa Luar Biasa Teknik Informatika 2024 (2 varian: biru panitia & oranye).",
+      "description": "Desain ID Card Musyawarah Mahasiswa Luar Biasa Teknik Informatika 2024 bertema \"Adaptasi Demi Kompetensi Organisasi\", ditampilkan dalam 2 varian warna (biru untuk PANITIA dan oranye).",
+      "tags": ["Graphic Design", "ID Card", "Musma"],
+      "repo_url": null,
+      "demo_url": null,
+      "image": "/assets/design-id-card-musma.png",
+      "page": 14
+    },
+    {
+      "slug": "cue-card-musmalub-ti-2024",
+      "title": "Cue Card Musyawarah Mahasiswa Luar Biasa Teknik Informatika 2024",
+      "year": 2024,
+      "category": "Graphic Design",
+      "featured": false,
+      "short_description": "Desain Cue Card untuk Musyawarah Mahasiswa Luar Biasa Teknik Informatika 2024.",
+      "description": "Cue Card resmi acara Musyawarah Mahasiswa Luar Biasa Teknik Informatika 2024 bertema \"Adaptasi Demi Kompetensi Organisasi\".",
+      "tags": ["Graphic Design", "Cue Card", "Musma"],
+      "repo_url": null,
+      "demo_url": null,
+      "image": "/assets/design-cue-card-musmalub.png",
+      "page": 15
+    },
+    {
+      "slug": "banner-musmalub-ti-2024",
+      "title": "Banner Musyawarah Mahasiswa Luar Biasa Teknik Informatika 2024",
+      "year": 2024,
+      "category": "Graphic Design",
+      "featured": false,
+      "short_description": "Desain banner acara Musyawarah Mahasiswa Luar Biasa Teknik Informatika 2024 di Gedung DPRD Surabaya.",
+      "description": "Banner acara Musyawarah Mahasiswa Luar Biasa Teknik Informatika 2024 (11-12 Mei 2024, Gedung DPRD Surabaya) bertema \"Adaptasi Demi Kompetensi Organisasi\".",
+      "tags": ["Graphic Design", "Banner", "Musma"],
+      "repo_url": null,
+      "demo_url": null,
+      "image": "/assets/design-banner-musmalub.png",
+      "page": 15
+    },
+    {
+      "slug": "virtual-background-kpu-pemira-2024",
+      "title": "Virtual Background KPU Pemira Teknik Informatika 2024",
+      "year": 2024,
+      "category": "Graphic Design",
+      "featured": false,
+      "short_description": "Desain Virtual Background KPU Pemira Jurusan Teknik Informatika (tema: Shaping the Future of Tech Leadership).",
+      "description": "Virtual Background acara KPU Pemira Jurusan Teknik Informatika bertema \"Shaping the Future of Tech Leadership\" (catatan: label caption PDF menulis 2024, teks pada desain tertulis 2023).",
+      "tags": ["Graphic Design", "Virtual Background", "KPU Pemira"],
+      "repo_url": null,
+      "demo_url": null,
+      "image": "/assets/design-vbg-pemira.png",
+      "page": 15
+    },
+    {
+      "slug": "cue-card-kpu-pemira-2024",
+      "title": "Cue Card KPU Pemira Teknik Informatika 2024",
+      "year": 2024,
+      "category": "Graphic Design",
+      "featured": false,
+      "short_description": "Desain Cue Card Debat KPU Pemira Jurusan Teknik Informatika (tema: Shaping the Future of Tech Leadership).",
+      "description": "Cue Card Debat Pemira Jurusan Teknik Informatika bertema \"Shaping the Future of Tech Leadership\" (catatan: label caption PDF menulis 2024, teks pada desain tertulis 2023).",
+      "tags": ["Graphic Design", "Cue Card", "KPU Pemira"],
+      "repo_url": null,
+      "demo_url": null,
+      "image": "/assets/design-cue-card-pemira.png",
+      "page": 15
+    }
+  ],
+  "content_creation": {
+    "title": "Pembuat Konten",
+    "subtitle": "SOCIAL MEDIA",
+    "description": "Dengan semangat yang kuat, saya menikmati membuat konten dan live dengan tema hiburan dan game. Saya berusaha menyajikan informasi secara menarik dan menghibur, mempersembahkan ulasan dan perbincangan yang mendalam untuk menginspirasi dan menghibur audiens saya.",
+    "platforms": [
+      {
+        "platform": "Instagram",
+        "handle": "@wangir_ar",
+        "url": "https://instagram.com/wangir_ar",
+        "notes_from_screenshot": "Nama profil: Aryaaa; Bio: \"Semua orang berhak berilmu - Informatics Engineering'22\"; ~1.090 pengikut"
+      },
+      {
+        "platform": "YouTube",
+        "handle": "Wangir channel",
+        "url": "https://www.youtube.com/@wangirchannel3417",
+        "notes_from_screenshot": "Menampilkan video tutorial jaringan komputer (Wireless & DHCP Server, MAIL Server, FTP Server, Web dan DNS Server)"
+      },
+      {
+        "platform": "TikTok",
+        "handle": "@wangir_ar",
+        "url": "https://tiktok.com/@wangir_ar",
+        "notes_from_screenshot": "Nama: Wangir; tautan terlihat: lemon8-app.com/Wangir; ~180 pengikut, ~1.594 suka"
+      }
+    ],
+    "page": 16
+  },
+  "small_businesses": [
+    {
+      "slug": "nesaride-official",
+      "name": "NesaRide",
+      "handle": "@nesaride.official",
+      "slogan": "#Solusi Mahasiswa Satset",
+      "description": "Inisiatif layanan transportasi digital yang dirancang khusus untuk mahasiswa UNESA dengan slogan \"#Solusi Mahasiswa Satset\". NesaRide beroperasi sebagai platform ojek online komunitas untuk menjawab kebutuhan mobilitas antar kampus yang efisien, aman, dan sangat terjangkau bagi kantong mahasiswa.",
+      "links": [
+        {
+          "platform": "Instagram",
+          "handle": "@nesaride.official",
+          "url": "https://instagram.com/nesaride.official"
+        },
+        {
+          "platform": "TikTok",
+          "handle": "@nesaride.official",
+          "url": "https://tiktok.com/@nesaride.official"
+        },
+        {
+          "platform": "Order Link",
+          "handle": "s.id/NESARIDEOFFICIAL",
+          "url": "https://s.id/NESARIDEOFFICIAL"
+        }
+      ],
+      "image": "/assets/business-nesaride.png",
+      "page": 17
+    },
+    {
+      "slug": "dna-craftt",
+      "name": "Dna Craft",
+      "handle": "@dna.craftt",
+      "slogan": null,
+      "description": "Dna Craft adalah bisnis yang baru kami dirikan, mengkhususkan diri dalam pembuatan aksesoris berbahan manik. Kami berkomitmen untuk menghasilkan produk-produk berkualitas tinggi dengan desain yang unik dan inovatif. Melalui penggunaan material-manik pilihan dan keahlian kerajinan yang cermat, kami berupaya memberikan nilai tambah kepada pelanggan kami dengan menyediakan aksesori yang elegan dan berkarakter.",
+      "links": [
+        {
+          "platform": "Shopee",
+          "handle": "dna.craftt",
+          "url": "https://shopee.co.id/dna.craftt"
+        },
+        {
+          "platform": "Instagram",
+          "handle": "@dna.craftt",
+          "url": "https://instagram.com/dna.craftt"
+        },
+        {
+          "platform": "TikTok",
+          "handle": "@manik.by.dna",
+          "url": "https://tiktok.com/@manik.by.dna"
+        },
+        {
+          "platform": "Link Bio",
+          "handle": "bit.ly/dna_craftt",
+          "url": "https://bit.ly/dna_craftt"
+        }
+      ],
+      "image": "/assets/business-dnacraft.png",
+      "page": 18
+    }
+  ],
+  "contact": {
+    "email": null,
+    "phone": null,
+    "website": null,
+    "location": "Surabaya, Indonesia",
+    "github": "https://github.com/aryamars",
+    "instagram": "https://instagram.com/wangir_ar",
+    "tiktok": "https://tiktok.com/@wangir_ar",
+    "youtube": null,
+    "cv_url": null
+  },
+  "links_found": [
+    {
+      "label": "GitHub Repo - Web Moro Seneng",
+      "url": "https://github.com/ZxuZen/Warung-Kopi.git",
+      "source_page": 12,
+      "source_type": "visible_text"
+    },
+    {
+      "label": "NesaRide Order Link (dari screenshot Instagram)",
+      "url": "https://s.id/NESARIDEOFFICIAL",
+      "source_page": 17,
+      "source_type": "screenshot_text"
+    },
+    {
+      "label": "Dna Craft Bio Link (dari screenshot Instagram)",
+      "url": "https://bit.ly/dna_craftt",
+      "source_page": 18,
+      "source_type": "screenshot_text"
+    },
+    {
+      "label": "Lemon8 (dari screenshot TikTok @wangir_ar)",
+      "url": "https://lemon8-app.com/Wangir",
+      "source_page": 16,
+      "source_type": "screenshot_text"
+    }
+  ],
+  "notes": [
+    {
+      "severity": "high",
+      "page": "1, 2, 12, 13, 19",
+      "issue": "tautan_dan_kontak_tidak_terlihat",
+      "detail": "Terdapat 3 ikon kontak di halaman 1 (website, email, telepon), tombol 'Download CV' (hal. 2), tautan 'See More' (hal. 12, 13, 19), dan 'Contact Me!' (hal. 19), tetapi tidak ada teks email, nomor WhatsApp/telepon, URL website, atau link CV di PDF. Mohon lengkapi jika ingin ditampilkan."
+    },
+    {
+      "severity": "high",
+      "page": "5, 6, 7, 8, 9",
+      "issue": "periode_pengalaman_kerja_kosong",
+      "detail": "Pengalaman kerja JNE, TelkomAkses, dan NesaRide tidak mencantumkan bulan/tahun periode. Es Teh S.O.L.O dan halaman 9 hanya mencantumkan durasi '6 bulan' tanpa rentang tanggal."
+    },
+    {
+      "severity": "medium",
+      "page": "3, 4, 10, 11, 14, 15, 16, 17, 18",
+      "issue": "layout_multi_kolom_dan_gambar",
+      "detail": "Halaman 3, 4, 10, 11 menggunakan layout multi-kolom (2-3 kolom). Halaman 14-15 berupa galeri gambar desain (7 proyek, 1 di antaranya memiliki 2 varian warna ID Card). Halaman 16-18 berisi screenshot profil media sosial beresolusi kecil sehingga angka follower/link dari screenshot perlu diverifikasi manual."
+    },
+    {
+      "severity": "medium",
+      "page": "14, 15",
+      "issue": "inkonsistensi_tahun_proyek_desain",
+      "detail": "Caption halaman 14-15 menuliskan '2024' pada Pamflet/Virtual Background/Cue Card KPU Pemira, sedangkan teks di dalam gambar desain menampilkan '2023' (25 Desember 2023)."
+    },
+    {
+      "severity": "low",
+      "page": "3, 10, 12",
+      "issue": "typo_dan_duplikasi_ocr",
+      "detail": "OCR halaman 3 menduplikasi teks SMA Negeri 1 Pamekasan (sudah dibersihkan sesuai visual). Pada halaman 10 teks vertikal PDF tertulis 'Oranisasi' (kurang huruf g). Pada halaman 12 deskripsi tertulis 'INLFIX' sedangkan judul 'InFlix' (dinormalisasi ke 'InFlix')."
+    },
+    {
+      "severity": "low",
+      "page": "1-19",
+      "issue": "aset_gambar_belum_diekstrak",
+      "detail": "Seluruh path '/assets/*.png' di file JSON adalah placeholder yang direkomendasikan. File gambar belum ada di folder assets/, sehingga pada Tahap 3 akan dipasang fallback placeholder SVG/CSS agar tidak ada gambar pecah."
+    },
+    {
+      "severity": "info",
+      "page": "workspace",
+      "issue": "status_environment",
+      "detail": "File portfolio.pdf belum berada di dalam folder 'porto-rust/' (dibaca dari lampiran PDF di chat). Rust (rustc/cargo) juga belum terdeteksi terpasang di komputer ini, sehingga diperlukan instalasi rustup sebelum menjalankan cargo check dan cargo run."
+    }
+  ]
+}
