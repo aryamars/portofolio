@@ -28,7 +28,7 @@
     "skills_overview": "Dengan keahlian yang luas dalam bidang teknologi informasi, saya seorang profesional yang berpengalaman dalam desain antarmuka pengguna (UI/UX), bahasa pemrograman, jaringan komputer, penyuntingan video, pengembangan web, dan kreasi konten. Dengan tingkat keahlian yang tinggi dalam setiap bidang tersebut, saya berkomitmen untuk memberikan kontribusi yang signifikan dalam proyek-proyek yang saya tangani, dengan terus mengembangkan keterampilan dan pengetahuan saya secara berkelanjutan.",
     "closing_title": "TERIMA KASIH",
     "closing_message": "Dengan keahlian yang telah saya kembangkan dan komitmen untuk terus belajar dan berkembang, saya siap untuk menghadapi setiap tantangan baru dan memberikan kontribusi yang berharga dalam proyek-proyek mendatang. Terima kasih atas kesempatan yang diberikan dan saya berharap dapat berkolaborasi dengan Anda di masa depan.",
-    "cv_url": null
+    "cv_url": "https://canva.link/zkuhh9tb82m5a9w"
   },
   "education": [
     {
@@ -163,7 +163,7 @@
       "description": "Media pembelajaran berbasis web untuk mengatasi kurangnya pemahaman konseptual logika pemrograman dasar bagi siswa.",
       "tags": ["Web App", "EdTech", "Pemrograman Dasar"],
       "repo_url": null,
-      "demo_url": null,
+      "demo_url": "https://ardu-labs.vercel.app",
       "image": "/assets/project-ardulabs.png",
       "page": null
     },
@@ -233,7 +233,7 @@
       "description": "Perangkat lunak komputer yang dirancang khusus untuk membantu mengelola operasional bisnis Loundry.",
       "tags": ["Software", "Operasional", "UMKM"],
       "repo_url": null,
-      "demo_url": null,
+      "demo_url": "https://loundry-cakmamat.vercel.app",
       "image": "/assets/project-loundry-cmm.png",
       "page": null
     },
@@ -479,14 +479,15 @@
   ],
   "contact": {
     "email": null,
-    "phone": null,
+    "phone": "+6285335915225",
+    "whatsapp": "https://wa.me/6285335915225",
     "website": null,
     "location": "Surabaya, Indonesia",
     "github": "https://github.com/aryamars",
     "instagram": "https://instagram.com/wangir_ar",
     "tiktok": "https://tiktok.com/@wangir_ar",
     "youtube": null,
-    "cv_url": null
+    "cv_url": "https://canva.link/zkuhh9tb82m5a9w"
   },
   "links_found": [
     {
