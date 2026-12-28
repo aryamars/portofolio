@@ -1,3 +1,6 @@
+# Static site build output
+dist/
+
 # Rust build artifacts
 target/
 **/*.rs.bk
