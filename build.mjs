@@ -37,6 +37,22 @@ function safeUrl(value) {
   return "";
 }
 
+function resolveWhatsappUrl(contact) {
+  const direct = safeUrl(contact?.whatsapp);
+  if (direct) return direct;
+  const digits = String(contact?.phone ?? "").replace(/\D/g, "");
+  return digits ? `https://wa.me/${digits}` : "";
+}
+
+function formatDisplayHost(url) {
+  try {
+    const parsed = new URL(url);
+    return parsed.hostname + (parsed.pathname && parsed.pathname !== "/" ? parsed.pathname : "");
+  } catch {
+    return url;
+  }
+}
+
 function isValidSlug(slug) {
   return /^[a-z0-9]+(?:-[a-z0-9]+)*$/i.test(slug);
 }
@@ -193,6 +209,7 @@ function renderIndex(data) {
   const cvUrl = safeUrl(summary.cv_url);
   const githubUrl = safeUrl(contact.github);
   const emailRaw = contact.email ? String(contact.email).trim() : "";
+  const whatsappUrl = resolveWhatsappUrl(contact);
   const instagramUrl = safeUrl(contact.instagram);
   const tiktokUrl = safeUrl(contact.tiktok);
 
@@ -544,9 +561,19 @@ function renderIndex(data) {
           >
             ${themeToggleIcons()}
           </button>
-          <a class="btn btn-primary btn-sm nav-cta-desktop" href="#contact"
+          ${
+            whatsappUrl
+              ? `<a
+            class="btn btn-primary btn-sm nav-cta-desktop"
+            href="${escapeAttr(whatsappUrl)}"
+            target="_blank"
+            rel="noopener noreferrer"
             >Contact Me</a
-          >
+          >`
+              : `<a class="btn btn-primary btn-sm nav-cta-desktop" href="#contact"
+            >Contact Me</a
+          >`
+          }
           <button
             class="menu-toggle"
             id="menuToggle"
@@ -849,8 +876,19 @@ ${businessesHtml}
 
             <div class="hero-actions">
               ${
+                whatsappUrl
+                  ? `<a
+                class="btn btn-primary"
+                href="${escapeAttr(whatsappUrl)}"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Contact Me (WhatsApp) ↗</a
+              >`
+                  : ""
+              }
+              ${
                 emailRaw
-                  ? `<a class="btn btn-primary" href="mailto:${escapeAttr(emailRaw)}"
+                  ? `<a class="btn btn-outline" href="mailto:${escapeAttr(emailRaw)}"
                 >Email Saya</a
               >`
                   : ""
@@ -858,7 +896,7 @@ ${businessesHtml}
               ${
                 instagramUrl
                   ? `<a
-                class="btn btn-primary"
+                class="btn ${whatsappUrl ? "btn-outline" : "btn-primary"}"
                 href="${escapeAttr(instagramUrl)}"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -918,6 +956,7 @@ function renderProject(data, project, prevProject, nextProject, related) {
   const { meta, profile, contact } = data;
   const repoUrl = safeUrl(project.repoUrl);
   const demoUrl = safeUrl(project.demoUrl);
+  const whatsappUrl = resolveWhatsappUrl(contact);
   const instagramUrl = safeUrl(contact.instagram);
 
   const relatedHtml = related.length
@@ -1034,6 +1073,14 @@ function renderProject(data, project, prevProject, nextProject, related) {
                 <span>Kategori</span>
                 <strong>${escapeHtml(project.category)}</strong>
               </div>
+              ${
+                demoUrl
+                  ? `<div class="detail-meta-row">
+                <span>Website</span>
+                <strong><a href="${escapeAttr(demoUrl)}" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">${escapeHtml(formatDisplayHost(demoUrl))} ↗</a></strong>
+              </div>`
+                  : ""
+              }
             </div>
 
             <div class="tags" style="margin-bottom: 1.5rem;">
@@ -1042,9 +1089,13 @@ function renderProject(data, project, prevProject, nextProject, related) {
 
             <div class="hero-actions" style="margin-top: 0;">
               ${repoUrl ? `<a class="btn btn-primary" href="${escapeAttr(repoUrl)}" target="_blank" rel="noopener noreferrer">Lihat Repository ↗</a>` : ""}
-              ${demoUrl ? `<a class="btn btn-outline" href="${escapeAttr(demoUrl)}" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>` : ""}
+              ${demoUrl ? `<a class="btn ${repoUrl ? "btn-outline" : "btn-primary"}" href="${escapeAttr(demoUrl)}" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>` : ""}
               ${instagramUrl ? `<a class="btn btn-ghost" href="${escapeAttr(instagramUrl)}" target="_blank" rel="noopener noreferrer">Instagram ↗</a>` : ""}
-              <a class="btn btn-ghost" href="/#contact">Hubungi Saya</a>
+              ${
+                whatsappUrl
+                  ? `<a class="btn btn-ghost" href="${escapeAttr(whatsappUrl)}" target="_blank" rel="noopener noreferrer">Hubungi Saya ↗</a>`
+                  : `<a class="btn btn-ghost" href="/#contact">Hubungi Saya</a>`
+              }
             </div>
           </div>
         </div>
