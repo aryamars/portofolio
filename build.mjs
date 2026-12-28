@@ -155,6 +155,16 @@ function experienceMetaLabel(exp) {
   return "Pengalaman Kerja";
 }
 
+function inferPlatform(p) {
+  if (p.platform === "web" || p.platform === "mobile" || p.platform === "design") {
+    return p.platform;
+  }
+  if (!p.featured) return "design";
+  const text = `${p.category ?? ""} ${(p.tags ?? []).join(" ")}`.toLowerCase();
+  if (/mobile|android|ios|iot/.test(text)) return "mobile";
+  return "web";
+}
+
 function toProjectView(p) {
   return {
     slug: p.slug,
@@ -162,6 +172,7 @@ function toProjectView(p) {
     year: p.year ?? null,
     yearLabel: p.year != null ? String(p.year) : "",
     category: p.category,
+    platform: inferPlatform(p),
     featured: Boolean(p.featured),
     shortDescription: p.short_description,
     description: p.description,
@@ -199,7 +210,8 @@ function renderIndex(data) {
     imageExists: assetExists(c.image),
   }));
   const projects = (data.projects ?? []).map(toProjectView);
-  const featuredProjects = projects.filter((p) => p.featured);
+  const webProjects = projects.filter((p) => p.featured && p.platform !== "mobile");
+  const mobileProjects = projects.filter((p) => p.featured && p.platform === "mobile");
   const designProjects = projects.filter((p) => !p.featured);
   const smallBusinesses = (data.small_businesses ?? []).map((b) => ({
     ...b,
@@ -369,9 +381,7 @@ function renderIndex(data) {
     )
     .join("\n");
 
-  const featuredProjectsHtml = featuredProjects
-    .map(
-      (project, i) => `            <a
+  const renderFeaturedCard = (project, i) => `            <a
               href="/projects/${escapeAttr(project.slug)}"
               class="spotlight-card project-card"
               data-reveal
@@ -404,9 +414,10 @@ function renderIndex(data) {
                 </div>
                 <span class="card-link">Lihat Detail →</span>
               </div>
-            </a>`
-    )
-    .join("\n");
+            </a>`;
+
+  const webProjectsHtml = webProjects.map(renderFeaturedCard).join("\n");
+  const mobileProjectsHtml = mobileProjects.map(renderFeaturedCard).join("\n");
 
   const designProjectsHtml = designProjects
     .map(
@@ -813,8 +824,14 @@ ${committeesHtml}
             lengkap proyek.
           </p>
 
-          <div class="projects-grid">
-${featuredProjectsHtml}
+          <h3 class="sub-heading" style="margin-top: 0;" data-reveal>Desktop &amp; Web</h3>
+          <div class="projects-grid projects-grid-web">
+${webProjectsHtml}
+          </div>
+
+          <h3 class="sub-heading" data-reveal>Android &amp; Mobile</h3>
+          <div class="projects-grid projects-grid-mobile">
+${mobileProjectsHtml}
           </div>
 
           <h3 class="sub-heading" data-reveal>Design Project</h3>

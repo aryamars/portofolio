@@ -980,6 +980,56 @@ p {
   aspect-ratio: 16 / 10;
 }
 
+.projects-grid-web {
+  align-items: stretch;
+}
+
+.projects-grid-web .project-card {
+  height: 100%;
+}
+
+.projects-grid-web .project-thumb {
+  aspect-ratio: 16 / 10;
+}
+
+.projects-grid-web .project-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.projects-grid-mobile {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.projects-grid-mobile .project-card {
+  height: 100%;
+}
+
+.projects-grid-mobile .project-thumb {
+  aspect-ratio: 3 / 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.projects-grid-mobile .project-thumb img {
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.projects-grid-mobile .project-thumb .media-placeholder {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+}
+
 .project-thumb {
   aspect-ratio: 16 / 10;
   overflow: hidden;
@@ -1330,7 +1380,8 @@ p {
 
   .committee-grid,
   .design-grid,
-  .social-grid {
+  .social-grid,
+  .projects-grid-mobile {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -1368,7 +1419,8 @@ p {
   .committee-grid,
   .design-grid,
   .social-grid,
-  .project-nav-bar {
+  .project-nav-bar,
+  .projects-grid-mobile {
     grid-template-columns: 1fr;
   }
 
